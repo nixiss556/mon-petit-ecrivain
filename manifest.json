@@ -1,0 +1,19 @@
+{
+  "name": "Mon Petit Écrivain",
+  "short_name": "Petit Écrivain",
+  "description": "Apprendre les lettres et composer des mots.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf5ff",
+  "theme_color": "#eaf5ff",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

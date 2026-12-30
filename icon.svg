@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#eaf5ff"/>
+<path d="M92 150 Q256 90 420 150 L420 380 Q256 320 92 380Z" fill="#fff" stroke="#24558b" stroke-width="18"/>
+<path d="M256 145V375" stroke="#24558b" stroke-width="14"/>
+<text x="145" y="280" font-size="118" font-family="Arial" font-weight="bold" fill="#23865b">A</text>
+<text x="278" y="280" font-size="118" font-family="Arial" font-weight="bold" fill="#e88a27">B</text>
+<path d="M175 405l145-145 38 38-145 145-54 16z" fill="#f3b33d" stroke="#8a5a17" stroke-width="10"/>
+</svg>
